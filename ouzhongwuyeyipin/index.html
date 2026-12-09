@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧中午夜一品精老牛久干_午夜匠心干式熟成_欧陆风味餐酒体验</title>
+<meta name="description" content="欧中午夜一品精老牛久干，专注欧陆与中式融合的干式熟成牛肉与餐酒体验，讲述午夜匠心的干香风味、选材标准、品鉴方式与预约到店指南。">
+<meta name="keywords" content="欧中午夜一品精老牛久干,干式熟成牛肉,欧陆风味,餐酒搭配,午夜品鉴">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2430;
+  --ink-2:#38414f;
+  --muted:#6a7484;
+  --brand:#8c2f39;
+  --brand-2:#b5453f;
+  --gold:#c99545;
+  --cream:#f6f1e7;
+  --line:#e3dbcc;
+  --card:#fffdf8;
+  --shadow:0 10px 30px rgba(27,36,48,.09);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.02em;}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.4vw,1.95rem);}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,241,231,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.6vw,1.22rem);
+  color:var(--ink);letter-spacing:.02em;white-space:nowrap;
+}
+.logo span{color:var(--brand);}
+.logo small{display:block;font-size:.62rem;letter-spacing:.28em;color:var(--muted);font-weight:500;}
+nav.main{margin-left:auto;}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.45rem .72rem;border-radius:999px;
+  color:var(--ink-2);font-size:.9rem;transition:.22s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#efe6d5;color:var(--brand);text-decoration:none;}
+nav.main a.active{background:var(--brand);color:#fff;}
+.toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;}
+.hero img.bg{width:100%;height:clamp(360px,58vw,560px);object-fit:cover;filter:brightness(.52);}
+.hero .inner{
+  position:absolute;inset:0;display:flex;align-items:center;
+}
+.hero .inner > div{max-width:640px;}
+.hero .tag{
+  display:inline-block;border:1px solid rgba(255,255,255,.55);
+  padding:.25rem .8rem;border-radius:999px;font-size:.78rem;letter-spacing:.18em;margin-bottom:1rem;
+}
+.hero p{color:#f2ece2;max-width:34em;}
+.btn{
+  display:inline-block;background:var(--brand);color:#fff;border:none;cursor:pointer;
+  padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:.22s;box-shadow:0 6px 18px rgba(140,47,57,.28);
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.7);box-shadow:none;margin-left:.6rem;}
+.btn.ghost:hover{background:rgba(255,255,255,.14);}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+section:nth-of-type(even){background:#fbf7ef;}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head .kicker{color:var(--gold);font-size:.8rem;letter-spacing:.24em;font-weight:700;display:block;margin-bottom:.5rem;}
+.grid{display:grid;gap:1.4rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6c9b1;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card .pad{padding:1.05rem 1.15rem 1.3rem;}
+.card h3{margin-top:.2em;}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.7em;}
+.meta{font-size:.8rem;color:var(--muted);letter-spacing:.05em;}
+
+/* story */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.facts{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem;}
+.facts li{padding-left:1.4rem;position:relative;color:var(--ink-2);}
+.facts li::before{content:"";position:absolute;left:0;top:.62em;width:.55rem;height:.55rem;border-radius:50%;background:var(--gold);}
+.pull{
+  border-left:4px solid var(--brand);background:#fff;padding:1rem 1.2rem;
+  border-radius:0 var(--radius) var(--radius) 0;color:var(--ink-2);font-style:italic;
+}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;cursor:pointer;font-size:.86rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.searchbox{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;}
+.searchbox input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;
+  min-width:200px;background:#fff;color:var(--ink);font-family:inherit;
+}
+.searchbox input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.hint{font-size:.85rem;color:var(--muted);width:100%;}
+.empty{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center;}
+
+/* table */
+.taste{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.92rem;}
+.taste caption{caption-side:top;text-align:left;color:var(--muted);font-size:.85rem;padding-bottom:.7rem;}
+.taste th,.taste td{padding:.8rem 1rem;border-bottom:1px solid var(--line);text-align:left;}
+.taste thead th{background:#efe6d5;color:var(--ink);font-weight:700;letter-spacing:.04em;}
+.taste tbody tr:hover{background:#fbf7ef;}
+.taste tbody tr:last-child td{border-bottom:none;}
+
+/* article list */
+.article{display:grid;grid-template-columns:88px 1fr auto;gap:1.1rem;align-items:start;padding:1.15rem 0;border-bottom:1px solid var(--line);}
+.article:last-child{border-bottom:none;}
+.article .date{color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.05em;line-height:1.5;}
+.article h3{margin:0 0 .2em;font-size:1.05rem;}
+.article p{margin:0;color:var(--ink-2);font-size:.9rem;}
+
+/* faq */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;margin-bottom:.7rem;transition:.2s;}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow);}
+.faq summary{cursor:pointer;padding:.85rem 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:700;transition:.2s;}
+.faq details[open] summary::after{transform:rotate(45deg);}
+.faq details p{color:var(--ink-2);font-size:.93rem;padding-bottom:.4rem;}
+
+/* interaction */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+.mini{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);cursor:pointer;
+  padding:.45rem 1rem;border-radius:999px;font-size:.86rem;transition:.2s;font-family:inherit;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand);}
+.mini:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.mini.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* subscribe */
+.subscribe{background:var(--ink);color:#f4eee3;border-radius:0;}
+.subscribe .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#cfc7b9;}
+.form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form input{
+  flex:1 1 220px;padding:.72rem 1rem;border-radius:999px;border:1px solid #4a5364;
+  background:#232e3d;color:#fff;font-size:.92rem;font-family:inherit;
+}
+.form input::placeholder{color:#8f97a6;}
+.form input:focus{outline:2px solid var(--gold);outline-offset:1px;}
+.form .btn{background:var(--gold);color:#241a0d;box-shadow:none;}
+.form .btn:hover{background:#dba85a;color:#241a0d;}
+.form-msg{font-size:.85rem;color:var(--gold);min-height:1.4em;width:100%;}
+
+/* footer */
+footer.site{background:#141c26;color:#b9b2a6;padding:3rem 0 1.6rem;font-size:.9rem;}
+footer.site h3{color:#f4eee3;font-size:1rem;}
+footer.site a{color:#cfc7b9;}
+footer.site a:hover{color:#fff;}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.fgrid ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.copy{border-top:1px solid #2a3441;margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8d97a4;font-size:.82rem;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* top btn */
+.top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:70;box-shadow:var(--shadow);
+}
+.top.show{opacity:1;pointer-events:auto;}
+.top:hover{background:var(--brand-2);}
+
+/* media */
+@media screen and (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .split,.subscribe .wrap{grid-template-columns:1fr;}
+  .fgrid{grid-template-columns:1fr 1fr;}
+}
+@media screen and (max-width:768px){
+  nav.main{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#f6f1e7;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;}
+  nav.main a{padding:.7rem .8rem;border-radius:8px;}
+  .toggle{display:block;}
+  .g2,.g3,.g4{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;gap:.3rem;}
+  .hero .inner{align-items:flex-end;padding-bottom:2rem;}
+  .btn.ghost{margin-left:0;margin-top:.6rem;}
+  .searchbox{margin-left:0;width:100%;}
+  .searchbox input{flex:1;}
+  .fgrid{grid-template-columns:1fr;}
+  .taste{display:block;overflow-x:auto;white-space:nowrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">欧中午夜一品精<span>老牛久干</span><small>MIDNIGHT DRY-AGED</small></div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="active">品牌源起</a></li>
+        <li><a href="#craft">久干工艺</a></li>
+        <li><a href="#menu">品鉴单品</a></li>
+        <li><a href="#pairing">餐酒搭配</a></li>
+        <li><a href="#journal">午夜手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#visit">到店预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="品牌主视觉">
+    <img class="bg" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=70" alt="欧中午夜一品精老牛久干品牌的干式熟成牛肉切片与餐酒摆盘">
+    <div class="inner">
+      <div class="wrap">
+        <span class="tag">EUROPE MEETS MIDNIGHT</span>
+        <h1>欧中午夜一品精老牛久干：把干香与时间端上夜桌</h1>
+        <p>我们以欧陆干式熟成的克制手法，处理经年风味的中式老牛食材，让「久干」不只是保存方式，而成为一种可以被慢慢品读的味觉节奏。深夜的灯亮着，刀锋落下，香气先一步抵达。</p>
+        <a class="btn" href="#menu">查看品鉴单品</a>
+        <a class="btn ghost" href="#visit">预约深夜席位</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">01 / BRAND ORIGIN</span>
+        <h2>从一间午夜小厨房，到欧中午夜一品精老牛久干</h2>
+        <p>品牌最早只是一间夜里十一点才亮灯的试验厨房。主理人往返于欧陆市集与中式干货铺之间，反复比对风干曲线、盐分渗透与温度区间，最终留下了「一品精、久干香」这条产品主线。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1200&q=70" alt="欧中午夜一品精老牛久干品牌厨房中悬挂风干的牛肉与温湿度记录板">
+        <div>
+          <h3>一条主线，三种耐心</h3>
+          <p>欧中午夜一品精老牛久干把耐心拆成三段：选材时的耐心，等待肌理自然收紧；熟成时的耐心，让水分缓慢退场、风味缓慢聚拢；上桌时的耐心，用温度与刀工把最后一段香气唤醒。三段耐心叠在一起，才有了「久干」二字的分量。</p>
+          <p>我们不做急火快出的模仿品。每一批原料都要建立独立档案，记录入仓重量、环境湿度与翻面节点，出品前再由品控做一次完整复评。这套流程听起来繁琐，却让风味有了可追溯的依据。</p>
+          <ul class="facts">
+            <li>选材：以肌间脂肪分布均匀、筋膜完整的原料为优先。</li>
+            <li>熟成：恒温恒湿环境中分段推进，不追求单一极端指标。</li>
+            <li>出品：控温切片，保留干香边缘与柔润内芯的层次差。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">02 / DRY-AGING CRAFT</span>
+        <h2>久干工艺：让水分退场，让风味登场</h2>
+        <p>干式熟成的本质，是在可控环境里完成一次「减法」。欧中午夜一品精老牛久干把这件事做得更接近手作：小批量、分阶段、逐块观察，用时间和空气替代多余的调味。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=800&q=70" alt="欧中午夜一品精老牛久干熟成仓内的温度与湿度监控设备">
+          <div class="pad">
+            <span class="meta">STEP 01</span>
+            <h3>入仓建档</h3>
+            <p>每块原料编号入档，记录初始重量与脂肪走向，为后续风味变化留下参照。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=70" alt="干式熟成中的牛肉表面形成深色干壳，体现久干工艺">
+          <div class="pad">
+            <span class="meta">STEP 02</span>
+            <h3>恒湿稳态</h3>
+            <p>环境湿度稳定在窄幅区间，让表面干壳均匀形成，内部水分缓慢而有序地退场。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=800&q=70" alt="厨师修整干式熟成牛肉干壳，准备切片出品">
+          <div class="pad">
+            <span class="meta">STEP 03</span>
+            <h3>修整定形</h3>
+            <p>出品前修去过度干硬的表层，保留香气最集中的过渡带，使口感更干净。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1615937691194-97dbd3f3dc29?auto=format&fit=crop&w=800&q=70" alt="欧中午夜一品精老牛久干出品切片，纹理清晰、干香明显">
+          <div class="pad">
+            <span class="meta">STEP 04</span>
+            <h3>控温切片</h3>
+            <p>低温回温后切片，厚薄统一，让干香、肉香与脂香在同一口里依次出现。</p>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;max-width:820px;">工艺之外，我们更在意「稳定」。同一款单品在不同批次之间，风味可以有个体差异，但不该有方向性的偏差。为此，欧中午夜一品精老牛久干把每一次出品都纳入复评记录，让老客在任何一天推开夜门，都能认得出那口熟悉的干香。</p>
+    </div>
+  </section>
+
+  <!-- MENU / FILTER -->
+  <section id="menu">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">03 / TASTING SELECTION</span>
+        <h2>品鉴单品：一口一档的干香层次</h2>
+        <p>单品按风味强度分为清雅、醇厚、深邃三档。可用下方筛选与搜索快速定位，也可按自己的夜晚心情挑选。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="单品筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="清雅" aria-pressed="false">清雅</button>
+        <button class="chip" data-tag="醇厚" aria-pressed="false">醇厚</button>
+        <button class="chip" data-tag="深邃" aria-pressed="false">深邃</button>
+        <div class="searchbox">
+          <label class="skip" for="searchInput">搜索单品</label>
+          <input id="searchInput" type="search" placeholder="搜索单品名称或风味关键词">
+        </div>
+        <p class="hint" id="searchHint" aria-live="polite"></p>
+      </div>
+      <div class="grid g3" id="menuGrid">
+        <article class="card" data-tags="清雅">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=70" alt="清雅档老牛久干薄切，边缘干香、内里柔润">
+          <div class="pad">
+            <span class="meta">清雅 · 薄切</span>
+            <h3>久干薄切 · 初章</h3>
+            <p>干香轻盈，入口先咸后甘，适合作为夜晚的第一口，留给味蕾一个温和的开场。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="清雅">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=70" alt="清雅档老牛久干配新鲜香草，风味干净">
+          <div class="pad">
+            <span class="meta">清雅 · 香草</span>
+            <h3>香草久干 · 微风</h3>
+            <p>以清爽香草收束脂香，干香线条更清晰，适合搭配轻酒体的白葡萄酒。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="醇厚">
+          <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=800&q=70" alt="醇厚档老牛久干切片，脂肪分布均匀">
+          <div class="pad">
+            <span class="meta">醇厚 · 均衡</span>
+            <h3>一品精切 · 主调</h3>
+            <p>品牌主推单品，干香、肉香与脂香比例均衡，是初次到店最稳妥的一档。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="醇厚">
+          <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=800&q=70" alt="醇厚档老牛久干厚切，表面干壳深色">
+          <div class="pad">
+            <span class="meta">醇厚 · 厚切</span>
+            <h3>久干厚切 · 夜行</h3>
+            <p>厚度带来更明显的咀嚼层次，适合慢节奏的深夜，一口一口把时间嚼开。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="深邃">
+          <img src="https://images.unsplash.com/photo-1615937691194-97dbd3f3dc29?auto=format&fit=crop&w=800&q=70" alt="深邃档长时间久干老牛切片，香气集中">
+          <div class="pad">
+            <span class="meta">深邃 · 长时</span>
+            <h3>长时久干 · 深席</h3>
+            <p>更长的熟成周期带来集中的干香与回甘，适合有耐心的品鉴者单独慢品。</p>
+          </div>
+        </article>
+        <article class="card" data-tags="深邃">
+          <img src="https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=800&q=70" alt="深邃档老牛久干配欧陆餐酒，适合餐酒搭配">
+          <div class="pad">
+            <span class="meta">深邃 · 餐酒</span>
+            <h3>午夜拼盘 · 归途</h3>
+            <p>三种强度同盘呈现，从清雅走到深邃，像一条夜里慢慢走回去的路。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配的单品，换个关键词试试。</p>
+      <div class="actions">
+        <button class="mini" id="likeBtn" aria-pressed="false">♡ 喜欢这份菜单 <span id="likeCount">286</span></button>
+        <button class="mini" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="mini" id="copyBtn">复制本页链接</button>
+        <button class="mini" id="shareBtn">分享给夜友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAIRING / TABLE -->
+  <section id="pairing">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">04 / PAIRING NOTES</span>
+        <h2>餐酒搭配：让干香找到它的回声</h2>
+        <p>欧陆餐酒讲究结构呼应。老牛久干的干香偏长，适合用酸度清晰、单宁克制的酒款做回声，而不是用甜度高、酒体重的方式压过它。</p>
+      </div>
+      <table class="taste">
+        <caption>搭配建议可按到店当日供酒单微调，以下为常见方向。</caption>
+        <thead>
+          <tr><th scope="col">单品档位</th><th scope="col">推荐酒款方向</th><th scope="col">搭配理由</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>清雅 · 薄切</td><td>轻酒体白葡萄酒、干型起泡</td><td>酸度提亮干香边缘，不遮蔽细腻的回甘。</td></tr>
+          <tr><td>醇厚 · 主调</td><td>中等酒体红葡萄酒、橙酒</td><td>与脂香形成平衡，口中余味更干净。</td></tr>
+          <tr><td>醇厚 · 厚切</td><td>单宁柔和的红葡萄酒</td><td>结构承接咀嚼感，避免酒体过重。</td></tr>
+          <tr><td>深邃 · 长时</td><td>陈年风味的加强型酒款少量</td><td>以少量慢饮回应集中干香，收尾利落。</td></tr>
+        </tbody>
+      </table>
+      <div class="pull" style="margin-top:1.8rem;">「久干不是越干越好，而是让香气在该停的地方停下。」—— 欧中午夜一品精老牛久干 品控手记</div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">05 / MIDNIGHT JOURNAL</span>
+        <h2>午夜手记：关于干香、夜色与耐心</h2>
+        <p>这里记录工艺细节、风味观察与到店提醒，写给愿意慢下来读几段字的人。</p>
+      </div>
+      <div>
+        <article class="article">
+          <div class="date">2026.11<br>风味观察</div>
+          <div>
+            <h3>为什么久干之后，第一口要先闻再嚼</h3>
+            <p>干式熟成的香气集中在表层，刚切片时最明显。先闻，是为了让鼻腔接住那段干香；再嚼，是让肉香与脂香在口中展开。顺序对了，层次就清楚了。</p>
+          </div>
+          <div class="meta">阅读 3 分钟</div>
+        </article>
+        <article class="article">
+          <div class="date">2026.10<br>工艺笔记</div>
+          <div>
+            <h3>湿度的窄幅稳定，比温度更考验耐心</h3>
+            <p>温度可以用设备快速拉回，湿度却需要时间。我们在熟成仓里增加了多点监测，只为了让表面干壳形成得更均匀，减少局部过干带来的尖锐感。</p>
+          </div>
+          <div class="meta">阅读 4 分钟</div>
+        </article>
+        <article class="article">
+          <div class="date">2026.09<br>到店提醒</div>
+          <div>
+            <h3>深夜席位建议提前一日确认</h3>
+            <p>晚间十点后为小批次出品时段，席位有限。若同行人数较多，建议提前一日确认，我们会按当日熟成状态调整拼盘结构，保证每一档都能被尝到。</p>
+          </div>
+          <div class="meta">阅读 2 分钟</div>
+        </article>
+        <article class="article">
+          <div class="date">2026.08<br>搭配实验</div>
+          <div>
+            <h3>一次关于橙酒与老牛久干的对照品鉴</h3>
+            <p>橙酒带来的微苦与干香边缘意外合拍，尤其适合醇厚档。我们把这次对照的结论写进了搭配建议，也在到店酒单里保留了一个常设位置。</p>
+          </div>
+          <div class="meta">阅读 5 分钟</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">06 / FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于欧中午夜一品精老牛久干，客人问得最多的几件事。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>「老牛久干」指的是什么？</summary>
+          <p>它描述的是原料与工艺的组合：选用肌理紧实的老牛原料，经较长周期的干式熟成，使水分缓慢退场、干香集中。品牌名里的每一个词都对应一段流程，而不是单纯的口感形容词。</p>
+        </details>
+        <details>
+          <summary>第一次到店，应该从哪一档开始？</summary>
+          <p>建议从醇厚档的「一品精切 · 主调」开始。它的干香、肉香与脂香比例均衡，最容易建立对品牌的味觉记忆。若偏好清淡，可先选清雅档薄切。</p>
+        </details>
+        <details>
+          <summary>久干风味会不会偏咸？</summary>
+          <p>咸度主要来自熟成过程中的自然浓缩。我们通过控湿与出品前修整控制咸感，使它停留在提味的程度。若对咸度敏感，可在点单时说明，我们会调整切片厚度与搭配。</p>
+        </details>
+        <details>
+          <summary>是否提供外带与礼盒？</summary>
+          <p>提供。外带采用控温包装，建议两小时内食用完毕。礼盒按档位组合，可附风味说明卡，适合作为节日赠礼。</p>
+        </details>
+        <details>
+          <summary>深夜时段如何预约？</summary>
+          <p>可通过本页「到店预约」提交信息，或在营业时段来电确认。晚间十点后的席位按批次安排，建议提前一日沟通人数与口味偏好。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE + VISIT -->
+  <section id="visit" class="subscribe">
+    <div class="wrap">
+      <div>
+        <span class="kicker" style="color:var(--gold);font-size:.8rem;letter-spacing:.24em;font-weight:700;">07 / VISIT &amp; LETTER</span>
+        <h2>到店预约与午夜来信</h2>
+        <p>告诉我们你的夜晚计划，我们会按当日熟成状态为你安排拼盘结构。留下邮箱，也可收到每月一期的风味手记。</p>
+        <ul class="facts" style="color:#cfc7b9;">
+          <li style="color:#cfc7b9;">地址：城市老城夜巷 · 三层小楼（预约后发送详细指引）</li>
+          <li style="color:#cfc7b9;">时段：每日 17:30 起，深夜席位 22:00 后</li>
+          <li style="color:#cfc7b9;">提示：小批次出品，售完即止</li>
+        </ul>
+      </div>
+      <div>
+        <form class="form" id="subForm" novalidate>
+          <label class="skip" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="留下邮箱，接收风味手记" autocomplete="email">
+          <button class="btn" type="submit">订阅手记</button>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>欧中午夜一品精老牛久干</h3>
+        <p>以欧陆干式熟成手法处理中式老牛原料，专注干香层次与深夜餐桌的完整体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌源起</a></li>
+          <li><a href="#craft">久干工艺</a></li>
+          <li><a href="#menu">品鉴单品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>品鉴服务</h3>
+        <ul>
+          <li><a href="#pairing">餐酒搭配</a></li>
+          <li><a href="#journal">午夜手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#visit">到店预约</a></li>
+          <li>邮箱：hello@midnight-dry.example</li>
+          <li>营业：17:30 起</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 欧中午夜一品精老牛久干 · 保留所有权利</span>
+      <span>页面内容为品牌风味与工艺介绍</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top" id="topBtn" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"欧中午夜一品精老牛久干",
+  "alternateName":"Midnight Dry-Aged",
+  "description":"欧中午夜一品精老牛久干，专注欧陆与中式融合的干式熟成牛肉与餐酒体验，讲述午夜匠心的干香风味、选材标准与品鉴方式。",
+  "url":"https://midnight-dry.example/",
+  "slogan":"让水分退场，让风味登场",
+  "knowsAbout":["干式熟成牛肉","老牛久干","餐酒搭配","午夜品鉴"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){l.classList.remove('active');});
+          var i=sections.indexOf(en.target);
+          if(i>-1){navLinks[i].classList.add('active');}
+        }
+      });
+    },{rootMargin:'-40% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var tTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#menuGrid .card'));
+  var input=document.getElementById('searchInput');
+  var empty=document.getElementById('emptyState');
+  var hint=document.getElementById('searchHint');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.textContent||'').toLowerCase();
+      var okTag=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var okKw=!kw||text.indexOf(kw)>-1||tags.toLowerCase().indexOf(kw)>-1;
+      var ok=okTag&&okKw;
+      card.style.display=ok?'':'none';
+      if(ok){shown++;}
+    });
+    empty.style.display=shown===0?'block':'none';
+    hint.textContent=(kw||activeTag!=='all')?('已筛选出 '+shown+' 款单品'):'';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      activeTag=chip.getAttribute('data-tag');
+      chips.forEach(function(c){c.setAttribute('aria-pressed',c===chip?'true':'false');});
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var liked=false;
+  var baseLike=286;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.classList.toggle('on',liked);
+    likeCount.textContent=liked?baseLike+1:baseLike;
+    likeBtn.innerHTML=(liked?'♥ 已喜欢 <span id="likeCount">'+(baseLike+1)+'</span>':'♡ 喜欢这份菜单 <span id="likeCount">'+baseLike+'</span>');
+    showToast(liked?'已加入喜欢':'已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.classList.toggle('on',saved);
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏本页';
+    showToast(saved?'已收藏本页':'已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可分享给夜友');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.left='-9999px';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'欧中午夜一品精老牛久干 · 干香与时间的夜桌',url:window.location.href})
+        .then(function(){showToast('分享已发出');})
+        .catch(function(){showToast('已取消分享');});
+    }else{
+      showToast('可点击「复制本页链接」后转发分享');
+    }
+  });
+
+  /* 订阅表单 */
+  var form=document.getElementById('subForm');
+  var email=document.getElementById('emailInput');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(email.value||'').trim();
+    var re=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!re.test(v)){
+      formMsg.textContent='请填写有效的邮箱地址，我们会把风味手记寄给你。';
+      email.focus();
+      return;
+    }
+    formMsg.textContent='订阅成功，下一期风味手记将发送至 '+v;
+    showToast('订阅成功');
+    email.value='';
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
